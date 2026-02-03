@@ -4,21 +4,22 @@ export default function Contact() {
       title: "Stage frontend developer",
       image: "/prompto.jpg",
       description:
-        "Stage gevolgd bij Prompto, waar ik ervaring heb opgedaan in frontend development met React en TypeScript. Takenpakket omvatte bugs fixen en nieuwe features implementeren.",
+        "Praktijkervaring opgedaan bij Prompto met React en TypeScript, waarbij ik verantwoordelijk was voor het oplossen van bugs en het ontwikkelen van nieuwe functionaliteiten. Mijn stage-logboek is beschikbaar om te downloaden voor extra inzicht.",
       website: "https://prompto.com/",
+      logboek: "/Tiago_Belmonte_Stage_Logboek.pdf",
     },
     {
       title: "Fabrieksmedewerker",
       image: "/vulkoprin.jpg",
       description:
-        "3 jaar gewerkt als machineoperator en pistoolspuiter bij Vulkoprin in Tielt. Verantwoordelijk voor het bedienen van machines, wielen te spuiten en kwaliteitscontrole.",
+        "Drie jaar praktijkervaring opgedaan bij Vulkoprin in Tielt als machineoperator en pistoolspuiter. Taken omvatten het spuiten van wielen voor uiteenlopende klanten, het bedienen van CNC-machines, kwaliteitscontrole en polyvalente ondersteuning zoals stockbeheer en digitale registraties in Phronesys.",
       website: "https://vulkoprin.be/nl/",
     },
     {
       title: "Stage + vakantiejob helpdesk medewerker",
       image: "/sintandries.jpg",
       description:
-        "Stage gevolgd en nadien 5 weken gewerkt op de helpdeskafdeling bij het Sint-Andriesziekenhuis. Takenpakket omvatte het ondersteunen van dokters en verpleegkundigen bij IT-problemen, het beheren van tickets en het bieden van technische ondersteuning.",
+        "Ervaring opgedaan op de IT-helpdesk van het Sint-Andriesziekenhuis, eerst via een stage en nadien gedurende vijf weken. Verantwoordelijk voor technische ondersteuning, ticketbeheer en het ondersteunen van zorgpersoneel bij IT-problemen.",
       website: "https://www.sintandriestielt.be/",
     },
   ];
@@ -51,6 +52,16 @@ export default function Contact() {
             >
               Website
             </a>
+            <br />
+            {item.logboek && (
+              <a
+                href="/Logblad_Stage.xlsx"
+                download
+                className="text-blue-600 hover:underline"
+              >
+                Logblad Stage
+              </a>
+            )}
           </div>
         ))}
       </div>
